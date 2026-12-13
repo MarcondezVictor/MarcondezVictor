@@ -8,7 +8,25 @@
 🔎 Looking for a curricular internship in software development (640 h, spring 2027) · Portugal, EU or remote
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,python,tailwind,supabase,postgres,java,cs,unity,docker,git&theme=dark" alt="TypeScript, Next.js, React, Python, Tailwind CSS, Supabase, PostgreSQL, Java, C#, Unity, Docker, Git"><img src="assets/packet-tracer.svg" height="48" alt="Cisco Packet Tracer" title="Cisco Packet Tracer">
+  <!-- Web -->
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" alt="TypeScript" title="TypeScript">
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" alt="JavaScript" title="JavaScript">
+  <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" alt="Next.js" title="Next.js">
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" alt="React" title="React">
+  <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" alt="Tailwind CSS" title="Tailwind CSS">
+  <img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48" alt="Supabase" title="Supabase">
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" alt="PostgreSQL" title="PostgreSQL">
+  <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="48" alt="Vercel" title="Vercel">
+  <br>
+  <!-- Languages, tools and networking -->
+  <img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" alt="Python" title="Python">
+  <img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" alt="Java" title="Java">
+  <img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="48" alt="Kotlin" title="Kotlin">
+  <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="48" alt="C#" title="C#">
+  <img src="https://skillicons.dev/icons?i=unity&theme=dark" width="48" alt="Unity" title="Unity">
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" alt="Docker" title="Docker">
+  <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" alt="Linux" title="Linux">
+  <img src="assets/packet-tracer.svg" width="48" alt="Cisco Packet Tracer" title="Cisco Packet Tracer">
 </p>
 
 #### Featured projects
