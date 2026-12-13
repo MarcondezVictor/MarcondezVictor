@@ -36,17 +36,17 @@ I worked my way up in restaurants, from behind the bar to running the floor, bef
 <a href="https://github.com/MarcondezVictor/RobotRAG"><img src="assets/cards/robotrag.gif" width="100%" alt="RobotRAG"></a>
 <p align="center">Autonomous robot for a 3D arena driven by a local RAG pipeline. Team project, class champion.<br><sub><a href="https://github.com/MarcondezVictor/RobotRAG">Repository</a> · <a href="https://github.com/kv4044/RobotRAG">Original team repo</a></sub></p>
 
-<a href="https://github.com/MarcondezVictor/survival-3d"><img src="assets/cards/survival-3d.gif" width="100%" alt="survival-3d"></a>
-<p align="center">First-person survival prototype: gathering, inventory, hunger, grid building and NavMesh wildlife.<br><sub><a href="https://github.com/MarcondezVictor/survival-3d">Repository</a></sub></p>
-
 <a href="https://github.com/MarcondezVictor/countrypedia"><img src="assets/cards/countrypedia.gif" width="100%" alt="countrypedia"></a>
 <p align="center">The country encyclopedia: facts, rankings and comparisons for 197 countries.<br><sub><a href="https://github.com/MarcondezVictor/countrypedia">Repository</a> · <a href="https://marcondezvictor.github.io/countrypedia/">Live site ↗</a></sub></p>
+
+<a href="https://github.com/MarcondezVictor/survival-3d"><img src="assets/cards/survival-3d.gif" width="100%" alt="survival-3d"></a>
+<p align="center">First-person survival prototype: gathering, inventory, hunger, grid building and NavMesh wildlife.<br><sub><a href="https://github.com/MarcondezVictor/survival-3d">Repository</a></sub></p>
 
 **Also:** [finance-manager](https://github.com/MarcondezVictor/finance-manager) (Next.js + Strapi finance app) · contributor to [UniPortal](https://uniportal-nu-murex.vercel.app), a university portal built by 30 students
 
 #### Outside of code
 
-I run to clear my head (most of my bugs get solved there), I'm a bit obsessed with maps, which is how wayfinder and countrypedia were born, and after years behind a steakhouse bar I can tell you which cut to order.
+I run to clear my head, I'm a bit obsessed with maps, which is how wayfinder and countrypedia were born, and after years behind a steakhouse bar I can tell you which cut to order.
 
 #### Let's talk
 
