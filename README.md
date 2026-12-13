@@ -8,7 +8,7 @@
 🔎 Looking for a curricular internship in software development (640 h, spring 2027) · Portugal, EU or remote
 
 <p align="center">
-  <sub><b>WEB</b></sub><br>
+  <sub><b>WEB</b></sub><br><sub>&nbsp;</sub><br>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&theme=dark"><img src="https://skillicons.dev/icons?i=ts&theme=light" width="48" alt="TypeScript" title="TypeScript"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js&theme=dark"><img src="https://skillicons.dev/icons?i=js&theme=light" width="48" alt="JavaScript" title="JavaScript"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs&theme=dark"><img src="https://skillicons.dev/icons?i=nextjs&theme=light" width="48" alt="Next.js" title="Next.js"></picture> &nbsp;
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <sub><b>BACKEND &amp; DEPLOY</b></sub><br>
+  <sub><b>BACKEND &amp; DEPLOY</b></sub><br><sub>&nbsp;</sub><br>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=supabase&theme=dark"><img src="https://skillicons.dev/icons?i=supabase&theme=light" width="48" alt="Supabase" title="Supabase"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark"><img src="https://skillicons.dev/icons?i=postgres&theme=light" width="48" alt="PostgreSQL" title="PostgreSQL"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vercel&theme=dark"><img src="https://skillicons.dev/icons?i=vercel&theme=light" width="48" alt="Vercel" title="Vercel"></picture> &nbsp;
@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <sub><b>LANGUAGES, GAMES &amp; NETWORKS</b></sub><br>
+  <sub><b>LANGUAGES, GAMES &amp; NETWORKS</b></sub><br><sub>&nbsp;</sub><br>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py&theme=dark"><img src="https://skillicons.dev/icons?i=py&theme=light" width="48" alt="Python" title="Python"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java&theme=dark"><img src="https://skillicons.dev/icons?i=java&theme=light" width="48" alt="Java" title="Java"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin&theme=dark"><img src="https://skillicons.dev/icons?i=kotlin&theme=light" width="48" alt="Kotlin" title="Kotlin"></picture> &nbsp;
