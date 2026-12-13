@@ -37,38 +37,23 @@
 
 #### Featured projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/MarcondezVictor/wayfinder"><img src="assets/wayfinder.gif" width="100%" alt="wayfinder demo: searching the world map, opening a country page and comparing two countries"></a>
-      <br><a href="https://github.com/MarcondezVictor/wayfinder"><b>wayfinder</b></a>
-      <br>Travel planning platform: interactive map, visas, costs and trip comparison. <a href="https://way-finder-fawn.vercel.app">Live demo ↗</a>
-      <br><sub>Next.js · TypeScript · Supabase</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/kv4044/RobotRAG"><img src="assets/robotrag.gif" width="100%" alt="RobotRAG demo: the agent plays on its own while its heat map fills in next to the live 3D arena"></a>
-      <br><a href="https://github.com/kv4044/RobotRAG"><b>RobotRAG</b></a> 🏆
-      <br>Autonomous robot for a 3D arena with a local RAG pipeline (Ollama). Class champion.
-      <br><sub>Java · Ollama · RAG</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/MarcondezVictor/restaurant-food-cost"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/restaurant-food-cost.svg"><img src="assets/restaurant-food-cost-light.svg" width="100%" alt="restaurant-food-cost: real food cost, invoice to plate, in progress"></picture></a>
-      <br><a href="https://github.com/MarcondezVictor/restaurant-food-cost"><b>restaurant-food-cost</b></a>
-      <br>Food cost tracker built for a real restaurant, from purchase invoice to the cost of every dish.
-      <br><sub>Next.js · Supabase · PostgreSQL</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/MarcondezVictor/survival-3d"><img src="assets/survival.gif" width="100%" alt="survival-3d gameplay: exploring the low-poly forest, gathering resources and placing blocks"></a>
-      <br><a href="https://github.com/MarcondezVictor/survival-3d"><b>survival-3d</b></a>
-      <br>First-person survival game prototype: gathering, inventory, hunger, building and NavMesh wildlife.
-      <br><sub>Unity · C#</sub>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/MarcondezVictor/wayfinder"><img src="assets/cards/wayfinder.gif" width="100%" alt="wayfinder: travel planning platform with an interactive map, visas, costs and trip comparison. Next.js, TypeScript, Supabase."></a>
+<p align="center"><sub><a href="https://github.com/MarcondezVictor/wayfinder">Repository</a> · <a href="https://way-finder-fawn.vercel.app">Live demo ↗</a></sub></p>
+<a href="https://github.com/MarcondezVictor/RobotRAG"><img src="assets/cards/robotrag.gif" width="100%" alt="RobotRAG: autonomous robot for a 3D arena with a local RAG pipeline (Java, Ollama). Class champion."></a>
+<p align="center"><sub><a href="https://github.com/MarcondezVictor/RobotRAG">Repository</a> · <a href="https://github.com/kv4044/RobotRAG">Original team repo</a></sub></p>
+<a href="https://github.com/MarcondezVictor/restaurant-food-cost"><img src="assets/cards/restaurant-food-cost.png" width="100%" alt="restaurant-food-cost: food cost tracker for independent restaurants, from invoice to plate. Next.js, Supabase, PostgreSQL. In progress."></a>
+<p align="center"><sub><a href="https://github.com/MarcondezVictor/restaurant-food-cost">Repository</a></sub></p>
+<a href="https://github.com/MarcondezVictor/survival-3d"><img src="assets/cards/survival-3d.gif" width="100%" alt="survival-3d: first-person survival game prototype in Unity and C#."></a>
+<p align="center"><sub><a href="https://github.com/MarcondezVictor/survival-3d">Repository</a></sub></p>
+<a href="https://github.com/MarcondezVictor/countrypedia"><img src="assets/cards/countrypedia.gif" width="100%" alt="countrypedia: country encyclopedia with facts, rankings and comparisons for 197 countries. HTML, CSS, JavaScript."></a>
+<p align="center"><sub><a href="https://github.com/MarcondezVictor/countrypedia">Repository</a> · <a href="https://marcondezvictor.github.io/countrypedia/">Live site ↗</a></sub></p>
 
-Also: [countrypedia](https://marcondezvictor.github.io/countrypedia/) (197-country encyclopedia, live) · [finance-manager](https://github.com/MarcondezVictor/finance-manager) (Next.js + Strapi finance app) · contributor to [UniPortal](https://uniportal-nu-murex.vercel.app) (30-student university portal)
+#### Also built
+
+<p align="center">
+  <a href="https://github.com/MarcondezVictor/finance-manager"><img src="assets/cards/finance-manager.png" width="49%" alt="finance-manager: personal finance app with accounts, expenses, tags and charts. Next.js, Strapi, SQLite."></a>
+  <a href="https://uniportal-nu-murex.vercel.app"><img src="assets/cards/uniportal.png" width="49%" alt="UniPortal: university portal built by 30 students, contributor."></a>
+</p>
 
 #### Connect
 
