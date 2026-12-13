@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Victor Hugo Lopes — full-stack developer, Next.js and Supabase. Brazil, Madeira, Tomar, Białystok.">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg"><img src="assets/banner-light.svg" width="100%" alt="Victor Hugo Lopes — full-stack developer, Next.js and Supabase. Brazil, Madeira, Tomar, Białystok."></picture>
 
 ### Hi, I'm Victor 👋
 
@@ -8,25 +8,31 @@
 🔎 Looking for a curricular internship in software development (640 h, spring 2027) · Portugal, EU or remote
 
 <p align="center">
-  <!-- Web -->
-  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" alt="TypeScript" title="TypeScript">
-  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" alt="JavaScript" title="JavaScript">
-  <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" alt="Next.js" title="Next.js">
-  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" alt="React" title="React">
-  <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" alt="Tailwind CSS" title="Tailwind CSS">
-  <img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="48" alt="Supabase" title="Supabase">
-  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" alt="PostgreSQL" title="PostgreSQL">
-  <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="48" alt="Vercel" title="Vercel">
-  <br>
-  <!-- Languages, tools and networking -->
-  <img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" alt="Python" title="Python">
-  <img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" alt="Java" title="Java">
-  <img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="48" alt="Kotlin" title="Kotlin">
-  <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="48" alt="C#" title="C#">
-  <img src="https://skillicons.dev/icons?i=unity&theme=dark" width="48" alt="Unity" title="Unity">
-  <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" alt="Docker" title="Docker">
-  <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" alt="Linux" title="Linux">
-  <img src="assets/cisco-packet-tracer.svg" width="48" alt="Cisco Packet Tracer" title="Cisco Packet Tracer">
+  <sub><b>WEB</b></sub><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&theme=dark"><img src="https://skillicons.dev/icons?i=ts&theme=light" width="48" alt="TypeScript" title="TypeScript"></picture> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js&theme=dark"><img src="https://skillicons.dev/icons?i=js&theme=light" width="48" alt="JavaScript" title="JavaScript"></picture> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs&theme=dark"><img src="https://skillicons.dev/icons?i=nextjs&theme=light" width="48" alt="Next.js" title="Next.js"></picture> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark"><img src="https://skillicons.dev/icons?i=react&theme=light" width="48" alt="React" title="React"></picture> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind&theme=dark"><img src="https://skillicons.dev/icons?i=tailwind&theme=light" width="48" alt="Tailwind CSS" title="Tailwind CSS"></picture>
+</p>
+
+<p align="center">
+  <sub><b>BACKEND &amp; DEPLOY</b></sub><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=supabase&theme=dark"><img src="https://skillicons.dev/icons?i=supabase&theme=light" width="48" alt="Supabase" title="Supabase"></picture> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark"><img src="https://skillicons.dev/icons?i=postgres&theme=light" width="48" alt="PostgreSQL" title="PostgreSQL"></picture> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vercel&theme=dark"><img src="https://skillicons.dev/icons?i=vercel&theme=light" width="48" alt="Vercel" title="Vercel"></picture> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker&theme=dark"><img src="https://skillicons.dev/icons?i=docker&theme=light" width="48" alt="Docker" title="Docker"></picture> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux&theme=dark"><img src="https://skillicons.dev/icons?i=linux&theme=light" width="48" alt="Linux" title="Linux"></picture>
+</p>
+
+<p align="center">
+  <sub><b>LANGUAGES, GAMES &amp; NETWORKS</b></sub><br>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py&theme=dark"><img src="https://skillicons.dev/icons?i=py&theme=light" width="48" alt="Python" title="Python"></picture> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java&theme=dark"><img src="https://skillicons.dev/icons?i=java&theme=light" width="48" alt="Java" title="Java"></picture> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin&theme=dark"><img src="https://skillicons.dev/icons?i=kotlin&theme=light" width="48" alt="Kotlin" title="Kotlin"></picture> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs&theme=dark"><img src="https://skillicons.dev/icons?i=cs&theme=light" width="48" alt="C#" title="C#"></picture> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=unity&theme=dark"><img src="https://skillicons.dev/icons?i=unity&theme=light" width="48" alt="Unity" title="Unity"></picture> &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cisco-packet-tracer.svg"><img src="assets/cisco-packet-tracer-light.svg" width="48" alt="Cisco Packet Tracer" title="Cisco Packet Tracer"></picture>
 </p>
 
 #### Featured projects
@@ -48,7 +54,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/MarcondezVictor/restaurant-food-cost"><img src="assets/restaurant-food-cost.svg" width="100%" alt="restaurant-food-cost: real food cost, invoice to plate, in progress"></a>
+      <a href="https://github.com/MarcondezVictor/restaurant-food-cost"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/restaurant-food-cost.svg"><img src="assets/restaurant-food-cost-light.svg" width="100%" alt="restaurant-food-cost: real food cost, invoice to plate, in progress"></picture></a>
       <br><a href="https://github.com/MarcondezVictor/restaurant-food-cost"><b>restaurant-food-cost</b></a>
       <br>Food cost tracker built for a real restaurant, from purchase invoice to the cost of every dish.
       <br><sub>Next.js · Supabase · PostgreSQL</sub>
