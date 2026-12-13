@@ -4,7 +4,7 @@
 
 🔭 Currently building **restaurant-food-cost**, a food cost tracker for independent restaurants<br>
 🎓 Software development student · Polytechnic University of Tomar · Erasmus in Poland<br>
-🍽️ Before code: F&B manager leading a team of 35<br>
+🍽️ Before code: F&B sub-manager leading a team of 35<br>
 🔎 Looking for a curricular internship in software development (640 h, spring 2027) · Portugal, EU or remote
 
 <p align="center">
