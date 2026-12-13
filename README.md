@@ -26,7 +26,7 @@
   <img src="https://skillicons.dev/icons?i=unity&theme=dark" width="48" alt="Unity" title="Unity">
   <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" alt="Docker" title="Docker">
   <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" alt="Linux" title="Linux">
-  <img src="assets/packet-tracer.svg" width="48" alt="Cisco Packet Tracer" title="Cisco Packet Tracer">
+  <img src="assets/cisco-packet-tracer.svg" width="48" alt="Cisco Packet Tracer" title="Cisco Packet Tracer">
 </p>
 
 #### Featured projects
